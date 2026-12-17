@@ -1,0 +1,37 @@
+---
+title: "Where to place a maize disease screening nursery in Ghana"
+author: "Immanuel Nana Amuah"
+format:
+  html:
+    embed-resources: true
+---
+
+## Summary
+
+A screening nursery for disease resistance needs disease stress that is both high and dependable, because a season without disease gives no information about resistance. Hourly weather from 2017 to 2024 was used to count the days each season when the weather favoured maize leaf diseases. The southern forest and transition zones of Ghana had the most risk days and the least year-to-year change; the north had far fewer.
+
+## Data and method
+
+A grid of 82 points, 0.5 degrees apart, was placed over Ghana and the hourly temperature and relative humidity for April to October of each year from 2017 to 2024 were downloaded from the Open-Meteo archive.
+
+An hour was counted as favourable when humidity was at least 90% and the temperature was between 18 and 27 °C. A day with at least six favourable hours was a risk day. The rule follows the idea used for gray leaf spot by Bhatia and Munkvold (2002), who counted hours of high humidity within a favourable temperature range, but with looser thresholds. For each point, the mean number of risk days per season and the coefficient of variation (CV) across the eight seasons were calculated and a point was marked as a hotspot when its mean was in the top 25% and its CV was below the median.
+
+## Results
+
+![Mean risk days per season at each point; triangles are hotspots](outputs/pressure_map.png){width=70%}
+
+Mean risk days ranged from 82 to 214 per season with points in the north having the fewest risk days, mostly between 90 and 130. All 21 hotspots were in the southern half, with five each in the Western and Ashanti Regions, three each in the Central and Eastern Regions, and the rest in Western North, Ahafo, Bono and Volta.
+
+![Mean risk days against year-to-year variation; dashed lines are the hotspot cut-offs](outputs/mean_vs_cv.png){width=70%}
+
+Points with more risk days also tended to vary less between years and as a result, the two hotspot conditions mostly selected the same places. This suggests that, in Ghana, a humid site is also likely to be a dependable one for leaf disease screening.
+
+## Limitations and next steps
+
+The rule appears too loose for the south because 17 of the 82 points had 205 or more risk days out of a possible 214, which means almost every day qualified; the rule cannot rank sites within the forest zone. This is likely because the thresholds are looser than those used by Bhatia and Munkvold (2002), who counted only hours with relative humidity of 95% or more and temperatures of 22 to 30 °C. Their stricter rule, or a leaf wetness model, would be needed to separate the southern sites.
+
+Again, one April to October window was used for the whole country, though the north has a single rainy season and the south has two. The grid is also coarse (about 55 km), so valleys and other local conditions are not captured. Hence the hotspots are best treated as areas to visit and test with field nurseries, not as final sites.
+
+## References
+
+Bhatia, A., & Munkvold, G. P. (2002). Relationships of environmental and cultural factors with severity of gray leaf spot in maize. *Plant Disease*, 86(10), 1127–1133. https://doi.org/10.1094/PDIS.2002.86.10.1127
